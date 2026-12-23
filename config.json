@@ -1,0 +1,2466 @@
+{
+  "bookId": "zvezdnyj-desant",
+  "bookTitle": "Звёздный десант",
+  "bookAuthor": "Роберт Хайнлайн",
+  "totalDurationSec": 3412.23,
+  "defaultQuestionDurationSec": 12,
+  "chapters": [
+    {
+      "id": "ch00",
+      "number": 0,
+      "title": "Вступление. Об авторе и книге",
+      "shortTitle": "Об авторе и книге",
+      "duration": 232.34,
+      "audio": "media/chapters/ch00.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch00_001.webp",
+          "title": "Отложенная рукопись 1958 года"
+        },
+        {
+          "time": 9.54,
+          "src": "media/slides/ch00_002.webp",
+          "title": "Газетная полоса с воззванием"
+        },
+        {
+          "time": 16.2,
+          "src": "media/slides/ch00_003.webp",
+          "title": "За пишущей машинкой ночью"
+        },
+        {
+          "time": 30.56,
+          "src": "media/slides/ch00_004.webp",
+          "title": "Рукопись на столе редакции"
+        },
+        {
+          "time": 37.34,
+          "src": "media/slides/ch00_005.webp",
+          "title": "Отказ редакторов"
+        },
+        {
+          "time": 45.82,
+          "src": "media/slides/ch00_006.webp",
+          "title": "Уход в новое издательство"
+        },
+        {
+          "time": 51.32,
+          "src": "media/slides/ch00_007.webp",
+          "title": "Журнал и книга 1959 года"
+        },
+        {
+          "time": 62.22,
+          "src": "media/slides/ch00_008.webp",
+          "title": "Ракетная статуэтка премии"
+        },
+        {
+          "time": 67.36,
+          "src": "media/slides/ch00_009.webp",
+          "title": "Шесть десятилетий споров"
+        },
+        {
+          "time": 74.08,
+          "src": "media/slides/ch00_010.webp",
+          "title": "Обвинение в милитаризме"
+        },
+        {
+          "time": 80.0,
+          "src": "media/slides/ch00_011.webp",
+          "title": "Защита чести и ответственности"
+        },
+        {
+          "time": 90.08,
+          "src": "media/slides/ch00_012.webp",
+          "title": "Тень кинопроектора девяностых"
+        },
+        {
+          "time": 95.4,
+          "src": "media/slides/ch00_013.webp",
+          "title": "Недочитанная книга"
+        },
+        {
+          "time": 104.62,
+          "src": "media/slides/ch00_014.webp",
+          "title": "Два разных образа романа"
+        },
+        {
+          "time": 115.36,
+          "src": "media/slides/ch00_015.webp",
+          "title": "Обложка и обманчивое ожидание"
+        },
+        {
+          "time": 119.1,
+          "src": "media/slides/ch00_016.webp",
+          "title": "Героический космический мираж"
+        },
+        {
+          "time": 128.18,
+          "src": "media/slides/ch00_017.webp",
+          "title": "Оригинальное имя солдата"
+        },
+        {
+          "time": 136.96,
+          "src": "media/slides/ch00_018.webp",
+          "title": "Бедная проклятая пехота"
+        },
+        {
+          "time": 146.68,
+          "src": "media/slides/ch00_019.webp",
+          "title": "Не только перестрелки"
+        },
+        {
+          "time": 151.0,
+          "src": "media/slides/ch00_020.webp",
+          "title": "Уроки этики и тихий перелом"
+        },
+        {
+          "time": 161.66,
+          "src": "media/slides/ch00_021.webp",
+          "title": "Пауза перед первой главой"
+        },
+        {
+          "time": 165.46,
+          "src": "media/slides/ch00_022.webp",
+          "title": "Простая фабула взросления"
+        },
+        {
+          "time": 176.44,
+          "src": "media/slides/ch00_023.webp",
+          "title": "Этический спор в обёртке боевика"
+        },
+        {
+          "time": 192.38,
+          "src": "media/slides/ch00_024.webp",
+          "title": "Круг три — замысел книги"
+        },
+        {
+          "time": 195.9,
+          "src": "media/slides/ch00_025.webp",
+          "title": "Две строчки перед действием"
+        },
+        {
+          "time": 202.72,
+          "src": "media/slides/ch00_026.webp",
+          "title": "Посвящение сержантам"
+        },
+        {
+          "time": 213.6,
+          "src": "media/slides/ch00_027.webp",
+          "title": "Не супермен, а воспитатель"
+        },
+        {
+          "time": 217.96,
+          "src": "media/slides/ch00_028.webp",
+          "title": "Эпиграф из окопов"
+        },
+        {
+          "time": 225.38,
+          "src": "media/slides/ch00_029.webp",
+          "title": "Захлопывается люк капсулы"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c03_ch00_0",
+          "shortsCode": "Круг 3",
+          "time": 161.86,
+          "question": "Почему trooper — не супергерой, а рабочий насилия, и зачем оборачивать этический спор в космический боевик?",
+          "anchor": "Остановимся здесь, ещё до первой главы. Фабула романа элементарна: богатый",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "Раздел 1. Колотун и рейд на планету тощих",
+      "shortTitle": "Колотун и рейд на планету тощих",
+      "duration": 289.3,
+      "audio": "media/chapters/ch01.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch01_001.webp",
+          "title": "В чреве «Роджера Янга»"
+        },
+        {
+          "time": 9.48,
+          "src": "media/slides/ch01_002.webp",
+          "title": "Колотун Хуана Рико"
+        },
+        {
+          "time": 19.46,
+          "src": "media/slides/ch01_003.webp",
+          "title": "Обстрелянный помощник командира"
+        },
+        {
+          "time": 24.4,
+          "src": "media/slides/ch01_004.webp",
+          "title": "Стимуляторы и гипнодинамика"
+        },
+        {
+          "time": 31.16,
+          "src": "media/slides/ch01_005.webp",
+          "title": "Вердикт психиатра"
+        },
+        {
+          "time": 39.42,
+          "src": "media/slides/ch01_006.webp",
+          "title": "Естественный страх смерти"
+        },
+        {
+          "time": 43.82,
+          "src": "media/slides/ch01_007.webp",
+          "title": "Сержант Джелал перед строем"
+        },
+        {
+          "time": 52.28,
+          "src": "media/slides/ch01_008.webp",
+          "title": "Командир после Расжака"
+        },
+        {
+          "time": 55.52,
+          "src": "media/slides/ch01_009.webp",
+          "title": "Отстранение больного бойца"
+        },
+        {
+          "time": 66.62,
+          "src": "media/slides/ch01_010.webp",
+          "title": "Полмиллиона за скафандр"
+        },
+        {
+          "time": 78.9,
+          "src": "media/slides/ch01_011.webp",
+          "title": "«Мне тут героев не надо»"
+        },
+        {
+          "time": 83.0,
+          "src": "media/slides/ch01_012.webp",
+          "title": "Сделать дело и не прохлопать отбой"
+        },
+        {
+          "time": 89.2,
+          "src": "media/slides/ch01_013.webp",
+          "title": "Спокойное напутствие капеллана"
+        },
+        {
+          "time": 104.3,
+          "src": "media/slides/ch01_014.webp",
+          "title": "Пауза на первой сцене"
+        },
+        {
+          "time": 107.48,
+          "src": "media/slides/ch01_015.webp",
+          "title": "Без бравады и высоких речей"
+        },
+        {
+          "time": 115.84,
+          "src": "media/slides/ch01_016.webp",
+          "title": "Телесный страх ветерана"
+        },
+        {
+          "time": 129.88,
+          "src": "media/slides/ch01_017.webp",
+          "title": "Круг один — честное начало"
+        },
+        {
+          "time": 132.1,
+          "src": "media/slides/ch01_018.webp",
+          "title": "Задача рейда на «тощих»"
+        },
+        {
+          "time": 139.24,
+          "src": "media/slides/ch01_019.webp",
+          "title": "Не захват и не бойня"
+        },
+        {
+          "time": 141.8,
+          "src": "media/slides/ch01_020.webp",
+          "title": "Показать силу и удержаться"
+        },
+        {
+          "time": 150.38,
+          "src": "media/slides/ch01_021.webp",
+          "title": "Жёсткий приказ перед сбросом"
+        },
+        {
+          "time": 159.9,
+          "src": "media/slides/ch01_022.webp",
+          "title": "Отстрел капсул в пустоту"
+        },
+        {
+          "time": 162.66,
+          "src": "media/slides/ch01_023.webp",
+          "title": "Вход в ночное небо планеты"
+        },
+        {
+          "time": 169.24,
+          "src": "media/slides/ch01_024.webp",
+          "title": "Прыжки по крышам в скафандрах"
+        },
+        {
+          "time": 177.52,
+          "src": "media/slides/ch01_025.webp",
+          "title": "Взрыв накрывает в воздухе"
+        },
+        {
+          "time": 184.05,
+          "src": "media/slides/ch01_026.webp",
+          "title": "«Я ведь поставил на пятнадцать секунд…»"
+        },
+        {
+          "time": 190.0,
+          "src": "media/slides/ch01_027.webp",
+          "title": "Возврат хладнокровия"
+        },
+        {
+          "time": 198.26,
+          "src": "media/slides/ch01_028.webp",
+          "title": "Пролом стены и особая бомба"
+        },
+        {
+          "time": 205.78,
+          "src": "media/slides/ch01_029.webp",
+          "title": "Говорящая бомба на полу"
+        },
+        {
+          "time": 220.97,
+          "src": "media/slides/ch01_030.webp",
+          "title": "Странная деталь рейда"
+        },
+        {
+          "time": 227.76,
+          "src": "media/slides/ch01_031.webp",
+          "title": "Грань между устрашением и террором"
+        },
+        {
+          "time": 243.84,
+          "src": "media/slides/ch01_032.webp",
+          "title": "Исчезновение Диззи Флореса"
+        },
+        {
+          "time": 247.3,
+          "src": "media/slides/ch01_033.webp",
+          "title": "Рико и Эйс выносят Диззи"
+        },
+        {
+          "time": 258.6,
+          "src": "media/slides/ch01_034.webp",
+          "title": "Опоздавший старт катера"
+        },
+        {
+          "time": 263.7,
+          "src": "media/slides/ch01_035.webp",
+          "title": "Маневр капитана Деладрие"
+        },
+        {
+          "time": 278.28,
+          "src": "media/slides/ch01_036.webp",
+          "title": "Гибель Диззи Флореса"
+        },
+        {
+          "time": 282.14,
+          "src": "media/slides/ch01_037.webp",
+          "title": "Откат назад — в детство Рико"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c01_ch01_0",
+          "shortsCode": "Круг 1",
+          "time": 104.5,
+          "question": "Почему «звёздный десантник» в первой сцене не герой, а дрожит от страха?",
+          "anchor": "Подождите на этой самой первой сцене. Обычно военный роман или",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c02_ch01_1",
+          "shortsCode": "Круг 2",
+          "time": 221.17,
+          "question": "Зачем бросать бомбу, которая на чужом языке предупреждает о взрыве?",
+          "anchor": "Вот странная деталь, которая совсем не вяжется с киношным образом",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "Раздел 2. Дом, школа и «флюгер»",
+      "shortTitle": "Дом, школа и «флюгер»",
+      "duration": 263.1,
+      "audio": "media/chapters/ch02.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch02_001.webp",
+          "title": "Возвращение в мирный дом"
+        },
+        {
+          "time": 5.56,
+          "src": "media/slides/ch02_002.webp",
+          "title": "Уютная столовая семьи Рико"
+        },
+        {
+          "time": 10.44,
+          "src": "media/slides/ch02_003.webp",
+          "title": "Беззаботный наследник"
+        },
+        {
+          "time": 20.62,
+          "src": "media/slides/ch02_004.webp",
+          "title": "План жизни от Эмилио Рико"
+        },
+        {
+          "time": 37.56,
+          "src": "media/slides/ch02_005.webp",
+          "title": "Обещание экскурсии на Марс"
+        },
+        {
+          "time": 49.98,
+          "src": "media/slides/ch02_006.webp",
+          "title": "Случайное слово о службе"
+        },
+        {
+          "time": 59.76,
+          "src": "media/slides/ch02_007.webp",
+          "title": "Вспышка гнева отца"
+        },
+        {
+          "time": 61.96,
+          "src": "media/slides/ch02_008.webp",
+          "title": "Презрение к неудачникам в форме"
+        },
+        {
+          "time": 68.26,
+          "src": "media/slides/ch02_009.webp",
+          "title": "Слёзы матери и раскол за столом"
+        },
+        {
+          "time": 74.06,
+          "src": "media/slides/ch02_010.webp",
+          "title": "Благополучие без права голоса"
+        },
+        {
+          "time": 84.62,
+          "src": "media/slides/ch02_011.webp",
+          "title": "Присмотримся к отцу"
+        },
+        {
+          "time": 95.36,
+          "src": "media/slides/ch02_012.webp",
+          "title": "Почему отец боится службы"
+        },
+        {
+          "time": 107.48,
+          "src": "media/slides/ch02_013.webp",
+          "title": "Школьный класс"
+        },
+        {
+          "time": 109.34,
+          "src": "media/slides/ch02_014.webp",
+          "title": "Предмет без экзаменов и оценок"
+        },
+        {
+          "time": 114.08,
+          "src": "media/slides/ch02_015.webp",
+          "title": "Подполковник Жан Дюбуа"
+        },
+        {
+          "time": 123.36,
+          "src": "media/slides/ch02_016.webp",
+          "title": "Холодная дистанция учителя"
+        },
+        {
+          "time": 127.5,
+          "src": "media/slides/ch02_017.webp",
+          "title": "Жест пустым рукавом"
+        },
+        {
+          "time": 137.88,
+          "src": "media/slides/ch02_018.webp",
+          "title": "Учитель, который отталкивает"
+        },
+        {
+          "time": 143.3,
+          "src": "media/slides/ch02_019.webp",
+          "title": "Странная педагогика"
+        },
+        {
+          "time": 145.28,
+          "src": "media/slides/ch02_020.webp",
+          "title": "Зачем презирать подростков"
+        },
+        {
+          "time": 156.9,
+          "src": "media/slides/ch02_021.webp",
+          "title": "Стычка на последнем уроке"
+        },
+        {
+          "time": 161.12,
+          "src": "media/slides/ch02_022.webp",
+          "title": "«Сила ничего не решает»"
+        },
+        {
+          "time": 167.18,
+          "src": "media/slides/ch02_023.webp",
+          "title": "«Спросите у отцов Карфагена»"
+        },
+        {
+          "time": 177.03,
+          "src": "media/slides/ch02_024.webp",
+          "title": "Насилие как верховный фактор истории"
+        },
+        {
+          "time": 185.64,
+          "src": "media/slides/ch02_025.webp",
+          "title": "Реплика, выводящая из себя"
+        },
+        {
+          "time": 189.98,
+          "src": "media/slides/ch02_026.webp",
+          "title": "Благородная ложь или право кулака"
+        },
+        {
+          "time": 203.54,
+          "src": "media/slides/ch02_027.webp",
+          "title": "Прогулка с Карлом и Кармен"
+        },
+        {
+          "time": 210.5,
+          "src": "media/slides/ch02_028.webp",
+          "title": "Пропасть между друзьями"
+        },
+        {
+          "time": 220.6,
+          "src": "media/slides/ch02_029.webp",
+          "title": "Мечты Карла и Карменситы"
+        },
+        {
+          "time": 227.98,
+          "src": "media/slides/ch02_030.webp",
+          "title": "Хуан — безвольный флюгер"
+        },
+        {
+          "time": 232.08,
+          "src": "media/slides/ch02_031.webp",
+          "title": "«Я бы всё же попробовал»"
+        },
+        {
+          "time": 244.7,
+          "src": "media/slides/ch02_032.webp",
+          "title": "Судьба вырастает из мелочи"
+        },
+        {
+          "time": 249.32,
+          "src": "media/slides/ch02_033.webp",
+          "title": "Твёрдый выбор против флюгера"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c05_ch02_0",
+          "shortsCode": "Круг 5",
+          "time": 84.82,
+          "question": "Почему отец с издёвкой относится к службе и подкупает сына Марсом?",
+          "anchor": "Присмотритесь к реакции Эмилио Рико. Он не тиран и не",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c08_ch02_1",
+          "shortsCode": "Круг 8",
+          "time": 143.5,
+          "question": "Почему подполковник Дюбуа в классе презирает учеников, а не вербует их?",
+          "anchor": "Странная педагогика, правда? Если государство заинтересовано в добровольцах, зачем отставной",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c16_ch02_2",
+          "shortsCode": "Круг 16",
+          "time": 185.84,
+          "question": "«Сила ничего не решает» — благородная ложь или защита от страха?",
+          "anchor": "Эта реплика Дюбуа десятилетиями выводит читателей из себя. Неужели школьная",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c04_ch02_3",
+          "shortsCode": "Круг 4",
+          "time": 244.9,
+          "question": "Почему Хуан — «флюгер», а Карл и Карменсита — нет?",
+          "anchor": "Посмотрите, из какой мелочи вырастает вся дальнейшая судьба героя. Почему",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "Раздел 3. Вербовка и граница",
+      "shortTitle": "Вербовка и граница",
+      "duration": 219.36,
+      "audio": "media/chapters/ch03.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch03_001.webp",
+          "title": "Каменный зал Федерал Билдинг"
+        },
+        {
+          "time": 7.04,
+          "src": "media/slides/ch03_002.webp",
+          "title": "Флотский сержант Хоу за столом"
+        },
+        {
+          "time": 10.62,
+          "src": "media/slides/ch03_003.webp",
+          "title": "Увечья ветерана без прикрас"
+        },
+        {
+          "time": 23.02,
+          "src": "media/slides/ch03_004.webp",
+          "title": "Намеренный разворот кресла"
+        },
+        {
+          "time": 28.62,
+          "src": "media/slides/ch03_005.webp",
+          "title": "Вызывающая грубость вербовщика"
+        },
+        {
+          "time": 36.18,
+          "src": "media/slides/ch03_006.webp",
+          "title": "Пугающие перспективы службы"
+        },
+        {
+          "time": 46.88,
+          "src": "media/slides/ch03_007.webp",
+          "title": "Закон о принятии каждого"
+        },
+        {
+          "time": 58.6,
+          "src": "media/slides/ch03_008.webp",
+          "title": "Сорок восемь часов на раздумья"
+        },
+        {
+          "time": 66.5,
+          "src": "media/slides/ch03_009.webp",
+          "title": "Вечерняя встреча на улице"
+        },
+        {
+          "time": 72.78,
+          "src": "media/slides/ch03_010.webp",
+          "title": "Крепкое рукопожатие протезом"
+        },
+        {
+          "time": 84.12,
+          "src": "media/slides/ch03_011.webp",
+          "title": "Незачем пугать людей на отдыхе"
+        },
+        {
+          "time": 91.76,
+          "src": "media/slides/ch03_012.webp",
+          "title": "«К нашим?! Давай лапу, сынок!»"
+        },
+        {
+          "time": 100.26,
+          "src": "media/slides/ch03_013.webp",
+          "title": "«Сделаем мужчину — или убьём»"
+        },
+        {
+          "time": 104.44,
+          "src": "media/slides/ch03_014.webp",
+          "title": "Парадокс отпугивающей вербовки"
+        },
+        {
+          "time": 108.1,
+          "src": "media/slides/ch03_015.webp",
+          "title": "Бутылочное горлышко системы"
+        },
+        {
+          "time": 125.8,
+          "src": "media/slides/ch03_016.webp",
+          "title": "Кабинет майора Вайсе"
+        },
+        {
+          "time": 138.18,
+          "src": "media/slides/ch03_017.webp",
+          "title": "Неделя над личным делом"
+        },
+        {
+          "time": 141.08,
+          "src": "media/slides/ch03_018.webp",
+          "title": "Мечта о разведке с неопсом"
+        },
+        {
+          "time": 150.36,
+          "src": "media/slides/ch03_019.webp",
+          "title": "Трезвый отказ по способностям"
+        },
+        {
+          "time": 161.34,
+          "src": "media/slides/ch03_020.webp",
+          "title": "Закрытая характеристика Дюбуа"
+        },
+        {
+          "time": 168.46,
+          "src": "media/slides/ch03_021.webp",
+          "title": "«Это — высокая похвала!»"
+        },
+        {
+          "time": 182.86,
+          "src": "media/slides/ch03_022.webp",
+          "title": "Направление в Мобильную Пехоту"
+        },
+        {
+          "time": 189.76,
+          "src": "media/slides/ch03_023.webp",
+          "title": "Прощание с Карлом и Кармен"
+        },
+        {
+          "time": 195.65,
+          "src": "media/slides/ch03_024.webp",
+          "title": "Рассвет и выход из «игрушечной комнаты»"
+        },
+        {
+          "time": 201.24,
+          "src": "media/slides/ch03_025.webp",
+          "title": "Почему именно пехота"
+        },
+        {
+          "time": 217.24,
+          "src": "media/slides/ch03_026.webp",
+          "title": "Граница личного выбора"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c06_ch03_0",
+          "shortsCode": "Круг 6",
+          "time": 104.64,
+          "question": "Зачем вербовщик без правой руки и обеих ног отпугивает добровольцев — и почему базовый срок службы всего два года?",
+          "anchor": "Вот удивительный парадокс устройства этой системы. Если государству нужны солдаты",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c07_ch03_1",
+          "shortsCode": "Круг 7",
+          "time": 201.44,
+          "question": "Зачем майор Вайсе отказывает Рико в К-9 — и что меняет пересечение границы?",
+          "anchor": "Почему майор Вайсе, человек, умеющий видеть людей насквозь, отказывает Рико",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "Раздел 4. Лагерь Кюри: ломка, ножи и формула Зима",
+      "shortTitle": "Лагерь Кюри: ломка, ножи и формула Зима",
+      "duration": 238.95,
+      "audio": "media/chapters/ch04.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch04_001.webp",
+          "title": "Прибытие в лагерь Артура Кюри"
+        },
+        {
+          "time": 8.02,
+          "src": "media/slides/ch04_002.webp",
+          "title": "Койки на склад, сон на земле"
+        },
+        {
+          "time": 20.54,
+          "src": "media/slides/ch04_003.webp",
+          "title": "Сержант Чарльз Зим"
+        },
+        {
+          "time": 26.34,
+          "src": "media/slides/ch04_004.webp",
+          "title": "Слом домашнего самоуважения"
+        },
+        {
+          "time": 33.4,
+          "src": "media/slides/ch04_005.webp",
+          "title": "В дюйме от носа чихнувшего"
+        },
+        {
+          "time": 42.88,
+          "src": "media/slides/ch04_006.webp",
+          "title": "«Сбежали из-под нянькиного передника»"
+        },
+        {
+          "time": 48.74,
+          "src": "media/slides/ch04_007.webp",
+          "title": "Вызов гиганта Брекинриджа"
+        },
+        {
+          "time": 55.3,
+          "src": "media/slides/ch04_008.webp",
+          "title": "Молниеносный приём Зима"
+        },
+        {
+          "time": 61.4,
+          "src": "media/slides/ch04_009.webp",
+          "title": "Зим и капитан Френкель — саватта"
+        },
+        {
+          "time": 68.4,
+          "src": "media/slides/ch04_010.webp",
+          "title": "Открытая дверь на выход"
+        },
+        {
+          "time": 78.28,
+          "src": "media/slides/ch04_011.webp",
+          "title": "Вопрос Теда Хендрика"
+        },
+        {
+          "time": 91.3,
+          "src": "media/slides/ch04_012.webp",
+          "title": "Зачем ножи в ядерный век"
+        },
+        {
+          "time": 100.62,
+          "src": "media/slides/ch04_013.webp",
+          "title": "Спокойный ответ Зима"
+        },
+        {
+          "time": 104.5,
+          "src": "media/slides/ch04_014.webp",
+          "title": "Бросок ножа в центр мишени"
+        },
+        {
+          "time": 113.18,
+          "src": "media/slides/ch04_015.webp",
+          "title": "«Бывают только опасные люди»"
+        },
+        {
+          "time": 121.86,
+          "src": "media/slides/ch04_016.webp",
+          "title": "Урок дозированной силы"
+        },
+        {
+          "time": 129.86,
+          "src": "media/slides/ch04_017.webp",
+          "title": "Нельзя всегда жать на кнопку"
+        },
+        {
+          "time": 135.32,
+          "src": "media/slides/ch04_018.webp",
+          "title": "От мягкого нажатия до уничтожения"
+        },
+        {
+          "time": 143.12,
+          "src": "media/slides/ch04_019.webp",
+          "title": "Черта между солдатом и политиком"
+        },
+        {
+          "time": 149.54,
+          "src": "media/slides/ch04_020.webp",
+          "title": "«Солдат не имеет права решать»"
+        },
+        {
+          "time": 158.2,
+          "src": "media/slides/ch04_021.webp",
+          "title": "Чиновники, генералы и пехота"
+        },
+        {
+          "time": 173.06,
+          "src": "media/slides/ch04_022.webp",
+          "title": "Формула сержанта Зима"
+        },
+        {
+          "time": 185.26,
+          "src": "media/slides/ch04_023.webp",
+          "title": "Слепое пятно: если ошибётся политик"
+        },
+        {
+          "time": 202.64,
+          "src": "media/slides/ch04_024.webp",
+          "title": "Кузница самообладания"
+        },
+        {
+          "time": 215.82,
+          "src": "media/slides/ch04_025.webp",
+          "title": "Укротить насилие, как дикий огонь"
+        },
+        {
+          "time": 224.7,
+          "src": "media/slides/ch04_026.webp",
+          "title": "Укрощает ли дисциплина огонь"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c09_ch04_0",
+          "shortsCode": "Круг 9",
+          "time": 173.26,
+          "question": "Кто говорит генералам «в какой мере» воевать — и что если ошибается сам политик?",
+          "anchor": "Остановимся на этой формуле сержанта Зима. С одной стороны, она",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c15_ch04_1",
+          "shortsCode": "Круг 15",
+          "time": 224.9,
+          "question": "Кто такие «менеджеры по управлению насилием» — и можно ли укротить огонь?",
+          "anchor": "Но возможно ли вообще вырастить таких «менеджеров по управлению насилием»",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "Раздел 5. Ночь перевала, пять плетей и казнь Диллингера",
+      "shortTitle": "Ночь перевала, пять плетей и казнь Диллингера",
+      "duration": 251.28,
+      "audio": "media/chapters/ch05.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch05_001.webp",
+          "title": "Катастрофа Теда Хендрика"
+        },
+        {
+          "time": 3.08,
+          "src": "media/slides/ch05_002.webp",
+          "title": "Удар по сержанту Зиму"
+        },
+        {
+          "time": 8.22,
+          "src": "media/slides/ch05_003.webp",
+          "title": "Тяжелейшее воинское преступление"
+        },
+        {
+          "time": 10.84,
+          "src": "media/slides/ch05_004.webp",
+          "title": "Публичная порка и позорное увольнение"
+        },
+        {
+          "time": 17.66,
+          "src": "media/slides/ch05_005.webp",
+          "title": "Бессонная ночь Хуана Рико"
+        },
+        {
+          "time": 20.42,
+          "src": "media/slides/ch05_006.webp",
+          "title": "Все внешние причины сгорели"
+        },
+        {
+          "time": 29.82,
+          "src": "media/slides/ch05_007.webp",
+          "title": "Решение уйти домой наутро"
+        },
+        {
+          "time": 33.58,
+          "src": "media/slides/ch05_008.webp",
+          "title": "У брезентовой стенки дежурной палатки"
+        },
+        {
+          "time": 38.18,
+          "src": "media/slides/ch05_009.webp",
+          "title": "Зим и капитан Френкель внутри"
+        },
+        {
+          "time": 50.14,
+          "src": "media/slides/ch05_010.webp",
+          "title": "Рапорт Зима о переводе"
+        },
+        {
+          "time": 56.4,
+          "src": "media/slides/ch05_011.webp",
+          "title": "«Хендрик мне нравился…»"
+        },
+        {
+          "time": 65.88,
+          "src": "media/slides/ch05_012.webp",
+          "title": "Крах иллюзии о безупречных взрослых"
+        },
+        {
+          "time": 79.98,
+          "src": "media/slides/ch05_013.webp",
+          "title": "У стенки ночной палатки"
+        },
+        {
+          "time": 82.66,
+          "src": "media/slides/ch05_014.webp",
+          "title": "Два лица сержанта Зима"
+        },
+        {
+          "time": 97.68,
+          "src": "media/slides/ch05_015.webp",
+          "title": "Утреннее письмо от Жана Дюбуа"
+        },
+        {
+          "time": 107.32,
+          "src": "media/slides/ch05_016.webp",
+          "title": "Ни следа прежнего высокомерия"
+        },
+        {
+          "time": 116.16,
+          "src": "media/slides/ch05_017.webp",
+          "title": "«Как нам всем знаком такой перевал!»"
+        },
+        {
+          "time": 129.04,
+          "src": "media/slides/ch05_018.webp",
+          "title": "Письмо удерживает Хуана в строю"
+        },
+        {
+          "time": 139.0,
+          "src": "media/slides/ch05_019.webp",
+          "title": "Главный внутренний перевал"
+        },
+        {
+          "time": 152.62,
+          "src": "media/slides/ch05_020.webp",
+          "title": "Очередь самого Рико"
+        },
+        {
+          "time": 156.4,
+          "src": "media/slides/ch05_021.webp",
+          "title": "Небрежность с имитатором ракеты"
+        },
+        {
+          "time": 167.56,
+          "src": "media/slides/ch05_022.webp",
+          "title": "Пять плетей перед строем"
+        },
+        {
+          "time": 177.36,
+          "src": "media/slides/ch05_023.webp",
+          "title": "Боль, стыд и навсегда усвоенный урок"
+        },
+        {
+          "time": 186.4,
+          "src": "media/slides/ch05_024.webp",
+          "title": "Телесное наказание в звёздную эпоху"
+        },
+        {
+          "time": 205.58,
+          "src": "media/slides/ch05_025.webp",
+          "title": "Самое страшное испытание лагеря"
+        },
+        {
+          "time": 210.06,
+          "src": "media/slides/ch05_026.webp",
+          "title": "Силуэт виселицы на плацу"
+        },
+        {
+          "time": 221.52,
+          "src": "media/slides/ch05_027.webp",
+          "title": "Полк отвечает за своего до конца"
+        },
+        {
+          "time": 229.23,
+          "src": "media/slides/ch05_028.webp",
+          "title": "Будничная тяжесть операции"
+        },
+        {
+          "time": 236.04,
+          "src": "media/slides/ch05_029.webp",
+          "title": "Кого спасает полк этой строгостью"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c21_ch05_0",
+          "shortsCode": "Круг 21",
+          "time": 80.18,
+          "question": "Внутренний круг: как один и тот же человек становится «богом» и «растерянным»?",
+          "anchor": "Задержимся у стенки этой палатки. Как так получается, что один",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c10_ch05_1",
+          "shortsCode": "Круг 10",
+          "time": 139.2,
+          "question": "В чём на самом деле состоит «главный перевал» из письма Дюбуа?",
+          "anchor": "О каком «главном перевале» пишет Дюбуа, если физическая боль и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c11_ch05_2",
+          "shortsCode": "Круг 11",
+          "time": 186.6,
+          "question": "Зачем идеальной армии будущего нужна публичная порка?",
+          "anchor": "Для современного читателя публичная порка в армии звёздной эпохи звучит",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c12_ch05_3",
+          "shortsCode": "Круг 12",
+          "time": 236.24,
+          "question": "Почему казнь Диллингера описана так буднично — и кого на самом деле спасают?",
+          "anchor": "Почему сцена повешения Диллингера описана так сухо и безжалостно спокойно",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "Раздел 6. Скафандр, «древо свободы», Буэнос-Айрес и улей багов",
+      "shortTitle": "Скафандр, «древо свободы», Буэнос-Айрес и улей багов",
+      "duration": 247.34,
+      "audio": "media/chapters/ch06.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch06_001.webp",
+          "title": "Первая встреча с силовым скафандром"
+        },
+        {
+          "time": 7.88,
+          "src": "media/slides/ch06_002.webp",
+          "title": "Мальчишеское восхищение техникой"
+        },
+        {
+          "time": 11.34,
+          "src": "media/slides/ch06_003.webp",
+          "title": "Сильнее танкового дивизиона"
+        },
+        {
+          "time": 18.7,
+          "src": "media/slides/ch06_004.webp",
+          "title": "Прыжок через реку и ракеты на плечах"
+        },
+        {
+          "time": 31.28,
+          "src": "media/slides/ch06_005.webp",
+          "title": "Война как «щелчок по носу»"
+        },
+        {
+          "time": 44.96,
+          "src": "media/slides/ch06_006.webp",
+          "title": "Мощь батальона на кончиках пальцев"
+        },
+        {
+          "time": 53.46,
+          "src": "media/slides/ch06_007.webp",
+          "title": "Зачем фантастика в этом романе"
+        },
+        {
+          "time": 62.18,
+          "src": "media/slides/ch06_008.webp",
+          "title": "Ядерный заряд в руках одного бойца"
+        },
+        {
+          "time": 72.16,
+          "src": "media/slides/ch06_009.webp",
+          "title": "Воспоминание о словах Дюбуа"
+        },
+        {
+          "time": 78.24,
+          "src": "media/slides/ch06_010.webp",
+          "title": "Богатые и свободные обыватели"
+        },
+        {
+          "time": 89.98,
+          "src": "media/slides/ch06_011.webp",
+          "title": "Против «прирождённых прав»"
+        },
+        {
+          "time": 100.23,
+          "src": "media/slides/ch06_012.webp",
+          "title": "Древо свободы требует цены"
+        },
+        {
+          "time": 111.42,
+          "src": "media/slides/ch06_013.webp",
+          "title": "Спор о гражданах и обывателях"
+        },
+        {
+          "time": 120.98,
+          "src": "media/slides/ch06_014.webp",
+          "title": "Политический ценз или личный выбор"
+        },
+        {
+          "time": 132.74,
+          "src": "media/slides/ch06_015.webp",
+          "title": "Горный лагерь в Скалистых горах"
+        },
+        {
+          "time": 140.94,
+          "src": "media/slides/ch06_016.webp",
+          "title": "Отчуждение в сияющем Ванкувере"
+        },
+        {
+          "time": 150.26,
+          "src": "media/slides/ch06_017.webp",
+          "title": "Незаметная война с арахнидами"
+        },
+        {
+          "time": 157.14,
+          "src": "media/slides/ch06_018.webp",
+          "title": "«Мир — когда не замечают погибших»"
+        },
+        {
+          "time": 171.18,
+          "src": "media/slides/ch06_019.webp",
+          "title": "Удар по Буэнос-Айресу"
+        },
+        {
+          "time": 176.3,
+          "src": "media/slides/ch06_020.webp",
+          "title": "Весть о гибели матери"
+        },
+        {
+          "time": 181.76,
+          "src": "media/slides/ch06_021.webp",
+          "title": "Первая высадка на Клендату"
+        },
+        {
+          "time": 189.4,
+          "src": "media/slides/ch06_022.webp",
+          "title": "Кровавый разгром на пустоши"
+        },
+        {
+          "time": 191.86,
+          "src": "media/slides/ch06_023.webp",
+          "title": "Лицом к лицу с врагом"
+        },
+        {
+          "time": 201.14,
+          "src": "media/slides/ch06_024.webp",
+          "title": "Кастовое общество улья"
+        },
+        {
+          "time": 211.76,
+          "src": "media/slides/ch06_025.webp",
+          "title": "Биологический тоталитаризм"
+        },
+        {
+          "time": 228.64,
+          "src": "media/slides/ch06_026.webp",
+          "title": "Самый острый вопрос войны"
+        },
+        {
+          "time": 232.7,
+          "src": "media/slides/ch06_027.webp",
+          "title": "Победить улей, не став ульем"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c18_ch06_0",
+          "shortsCode": "Круг 18",
+          "time": 53.66,
+          "question": "Зачем пехотинцу силовой скафандр с тактическим ядерным оружием — и нужна ли роману фантастика?",
+          "anchor": "Задумаемся о роли самой фантастики в этом романе. Можно было",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c20_ch06_1",
+          "shortsCode": "Круг 20",
+          "time": 111.62,
+          "question": "Цена личного выбора и «древо свободы»: политический ценз или внутренняя граница субъектности?",
+          "anchor": "Вокруг этого разделения на граждан и обывателей сломано больше всего",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c17_ch06_2",
+          "shortsCode": "Круг 17",
+          "time": 228.84,
+          "question": "Баги как «идеальный коммунизм»: можно ли победить улей, не превратившись в улей?",
+          "anchor": "И здесь возникает один из самых острых вопросов романа. Если",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "Раздел 7. «Дикобразы Расжака» и лейтенант Джелал",
+      "shortTitle": "«Дикобразы Расжака» и лейтенант Джелал",
+      "duration": 201.14,
+      "audio": "media/chapters/ch07.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch07_001.webp",
+          "title": "Возвращение на «Роджер Янг»"
+        },
+        {
+          "time": 7.12,
+          "src": "media/slides/ch07_002.webp",
+          "title": "Подколка корабельного артиллериста"
+        },
+        {
+          "time": 18.44,
+          "src": "media/slides/ch07_003.webp",
+          "title": "«Как обычно» — горечь по Диззи"
+        },
+        {
+          "time": 32.52,
+          "src": "media/slides/ch07_004.webp",
+          "title": "Ремонт пятидесяти трёх скафандров"
+        },
+        {
+          "time": 42.76,
+          "src": "media/slides/ch07_005.webp",
+          "title": "Настоящие капральские лычки"
+        },
+        {
+          "time": 47.44,
+          "src": "media/slides/ch07_006.webp",
+          "title": "Утверждение приказа Деладрие и Джелалом"
+        },
+        {
+          "time": 53.8,
+          "src": "media/slides/ch07_007.webp",
+          "title": "Осторожный разговор с капралом Эйсом"
+        },
+        {
+          "time": 63.12,
+          "src": "media/slides/ch07_008.webp",
+          "title": "Примирение после спасения Флореса"
+        },
+        {
+          "time": 74.4,
+          "src": "media/slides/ch07_009.webp",
+          "title": "Модель корабля для капитана Деладрие"
+        },
+        {
+          "time": 88.2,
+          "src": "media/slides/ch07_010.webp",
+          "title": "Курс на секретную базу Санктори"
+        },
+        {
+          "time": 94.54,
+          "src": "media/slides/ch07_011.webp",
+          "title": "Джелал утверждён в лейтенанты"
+        },
+        {
+          "time": 102.74,
+          "src": "media/slides/ch07_012.webp",
+          "title": "По-прежнему вместе со взводом"
+        },
+        {
+          "time": 106.7,
+          "src": "media/slides/ch07_013.webp",
+          "title": "Требование капитана Деладрие"
+        },
+        {
+          "time": 119.72,
+          "src": "media/slides/ch07_014.webp",
+          "title": "Разговоры о новом имени взвода"
+        },
+        {
+          "time": 128.3,
+          "src": "media/slides/ch07_015.webp",
+          "title": "Визит к Джелалу: «Ягуары Джелли»"
+        },
+        {
+          "time": 139.2,
+          "src": "media/slides/ch07_016.webp",
+          "title": "«Сколько человек за?» — «Все»"
+        },
+        {
+          "time": 148.64,
+          "src": "media/slides/ch07_017.webp",
+          "title": "«Пятьдесят два за… Большинство — против!»"
+        },
+        {
+          "time": 156.42,
+          "src": "media/slides/ch07_018.webp",
+          "title": "Тихий жест настоящего командира"
+        },
+        {
+          "time": 167.64,
+          "src": "media/slides/ch07_019.webp",
+          "title": "Власть без тщеславия"
+        },
+        {
+          "time": 180.6,
+          "src": "media/slides/ch07_020.webp",
+          "title": "Секретная планета-база Санктори"
+        },
+        {
+          "time": 192.24,
+          "src": "media/slides/ch07_021.webp",
+          "title": "Направление в офицерское училище"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c13_ch07_0",
+          "shortsCode": "Круг 13",
+          "time": 156.62,
+          "question": "Почему лейтенант Джелал пытается скрыть повышение и запрещает переименовывать «Дикобразов Расжака»?",
+          "anchor": "Остановимся на этом тихом, но очень ярком жесте. Джелал уже",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "Раздел 8. Офицерское училище: шевроны, Кармен и встреча с отцом",
+      "shortTitle": "Офицерское училище: шевроны, Кармен и встреча с отцом",
+      "duration": 263.07,
+      "audio": "media/chapters/ch08.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch08_001.webp",
+          "title": "На космодроме с сержантскими нашивками"
+        },
+        {
+          "time": 10.22,
+          "src": "media/slides/ch08_002.webp",
+          "title": "Хуан оборачивается"
+        },
+        {
+          "time": 13.86,
+          "src": "media/slides/ch08_003.webp",
+          "title": "Капрал Мобильной Пехоты"
+        },
+        {
+          "time": 20.78,
+          "src": "media/slides/ch08_004.webp",
+          "title": "Путь Эмилио от бизнесмена к солдату"
+        },
+        {
+          "time": 41.94,
+          "src": "media/slides/ch08_005.webp",
+          "title": "Объятие отца и сына"
+        },
+        {
+          "time": 47.34,
+          "src": "media/slides/ch08_006.webp",
+          "title": "«Я хотел знать, что я мужчина»"
+        },
+        {
+          "time": 60.74,
+          "src": "media/slides/ch08_007.webp",
+          "title": "Переворот судьбы Эмилио Рико"
+        },
+        {
+          "time": 73.62,
+          "src": "media/slides/ch08_008.webp",
+          "title": "Достоинство после потери всего"
+        },
+        {
+          "time": 86.76,
+          "src": "media/slides/ch08_009.webp",
+          "title": "Порог офицерского училища"
+        },
+        {
+          "time": 97.14,
+          "src": "media/slides/ch08_010.webp",
+          "title": "«Начать можете с того, что спорете шевроны»"
+        },
+        {
+          "time": 107.36,
+          "src": "media/slides/ch08_011.webp",
+          "title": "«Не сержант, а просто мистер»"
+        },
+        {
+          "time": 110.68,
+          "src": "media/slides/ch08_012.webp",
+          "title": "Учебка в квадрате и в кубе"
+        },
+        {
+          "time": 122.38,
+          "src": "media/slides/ch08_013.webp",
+          "title": "Днём — кадеты и наука стратегии"
+        },
+        {
+          "time": 133.44,
+          "src": "media/slides/ch08_014.webp",
+          "title": "Каждый час отдан учёбе"
+        },
+        {
+          "time": 139.88,
+          "src": "media/slides/ch08_015.webp",
+          "title": "«Громить всё вокруг и беречь полсотни людей»"
+        },
+        {
+          "time": 149.95,
+          "src": "media/slides/ch08_016.webp",
+          "title": "Любить, но не быть нянькой"
+        },
+        {
+          "time": 158.82,
+          "src": "media/slides/ch08_017.webp",
+          "title": "На пороге училища"
+        },
+        {
+          "time": 161.5,
+          "src": "media/slides/ch08_018.webp",
+          "title": "Зачем обнулять прошлые заслуги"
+        },
+        {
+          "time": 180.0,
+          "src": "media/slides/ch08_019.webp",
+          "title": "Неожиданный визит на вечерней перекличке"
+        },
+        {
+          "time": 185.14,
+          "src": "media/slides/ch08_020.webp",
+          "title": "Лейтенант космофлота Карменсита Ибаньес"
+        },
+        {
+          "time": 199.74,
+          "src": "media/slides/ch08_021.webp",
+          "title": "Увольнительная на три часа"
+        },
+        {
+          "time": 207.88,
+          "src": "media/slides/ch08_022.webp",
+          "title": "Весть о гибели Карла на Плутоне"
+        },
+        {
+          "time": 214.8,
+          "src": "media/slides/ch08_023.webp",
+          "title": "Кармен снимает белую пилотку"
+        },
+        {
+          "time": 227.04,
+          "src": "media/slides/ch08_024.webp",
+          "title": "Перед ним — настоящий офицер и воин"
+        },
+        {
+          "time": 237.04,
+          "src": "media/slides/ch08_025.webp",
+          "title": "Уважение без любовной зависимости"
+        },
+        {
+          "time": 242.84,
+          "src": "media/slides/ch08_026.webp",
+          "title": "Звёзды вместо награды герою"
+        },
+        {
+          "time": 250.0,
+          "src": "media/slides/ch08_027.webp",
+          "title": "Смысл обритой головы пилота"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c24_ch08_0",
+          "shortsCode": "Круг 24",
+          "time": 60.94,
+          "question": "Почему Эмилио Рико спасается именно тогда, когда теряет жену и бизнес?",
+          "anchor": "Подумайте об этом удивительном перевороте. Вся прежняя жизнь Эмилио Рико",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c14_ch08_1",
+          "shortsCode": "Круг 14",
+          "time": 159.02,
+          "question": "Зачем в офицерском училище срывают шевроны и учат «любить подчинённых, но не превращаться в няньку»?",
+          "anchor": "Задержимся на пороге этого училища. Зачем с заслуженного сержанта первым",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c22_ch08_2",
+          "shortsCode": "Круг 22",
+          "time": 243.04,
+          "question": "Внутренний круг: почему Кармен выбирает звёзды, а не Хуана — и что значит её бритая голова?",
+          "anchor": "В классическом боевике пятидесятых годов герой в финале почти всегда",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "Раздел 9. Лекция майора Рейда: история победителей и один пленный",
+      "shortTitle": "Лекция майора Рейда: история победителей и один пленный",
+      "duration": 260.92,
+      "audio": "media/chapters/ch09.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch09_001.webp",
+          "title": "Снова История и Философия Морали"
+        },
+        {
+          "time": 8.26,
+          "src": "media/slides/ch09_002.webp",
+          "title": "Слепой майор Рейд за кафедрой"
+        },
+        {
+          "time": 17.38,
+          "src": "media/slides/ch09_003.webp",
+          "title": "Зачем существует Федерация"
+        },
+        {
+          "time": 26.4,
+          "src": "media/slides/ch09_004.webp",
+          "title": "Память о словах Дюбуа"
+        },
+        {
+          "time": 38.78,
+          "src": "media/slides/ch09_005.webp",
+          "title": "Закат и отмирание демократий"
+        },
+        {
+          "time": 53.94,
+          "src": "media/slides/ch09_006.webp",
+          "title": "Война конца XX века и развал"
+        },
+        {
+          "time": 67.83,
+          "src": "media/slides/ch09_007.webp",
+          "title": "Ветераны в шотландском Абердине"
+        },
+        {
+          "time": 81.72,
+          "src": "media/slides/ch09_008.webp",
+          "title": "Ветераны не лучше и не святее"
+        },
+        {
+          "time": 94.82,
+          "src": "media/slides/ch09_009.webp",
+          "title": "Общее благо выше своей шкуры"
+        },
+        {
+          "time": 101.88,
+          "src": "media/slides/ch09_010.webp",
+          "title": "Проверка основы этой лекции"
+        },
+        {
+          "time": 110.92,
+          "src": "media/slides/ch09_011.webp",
+          "title": "«История победителей» или защита от коррупции"
+        },
+        {
+          "time": 127.64,
+          "src": "media/slides/ch09_012.webp",
+          "title": "Весть о гибели Сан-Франциско"
+        },
+        {
+          "time": 137.68,
+          "src": "media/slides/ch09_013.webp",
+          "title": "Перемирие в Нью-Дели и брошенные пленные"
+        },
+        {
+          "time": 147.82,
+          "src": "media/slides/ch09_014.webp",
+          "title": "Вопрос в лоб: тысяча пленных"
+        },
+        {
+          "time": 161.32,
+          "src": "media/slides/ch09_015.webp",
+          "title": "«Да, сэр! Повода более чем достаточно»"
+        },
+        {
+          "time": 165.84,
+          "src": "media/slides/ch09_016.webp",
+          "title": "Майор сжимает тиски: а один пленный?"
+        },
+        {
+          "time": 173.96,
+          "src": "media/slides/ch09_017.webp",
+          "title": "Один человек против целой страны"
+        },
+        {
+          "time": 183.92,
+          "src": "media/slides/ch09_018.webp",
+          "title": "«Не важно — тысяча или один. Следует драться»"
+        },
+        {
+          "time": 193.38,
+          "src": "media/slides/ch09_019.webp",
+          "title": "Задача о «тысяче картофелин»"
+        },
+        {
+          "time": 204.62,
+          "src": "media/slides/ch09_020.webp",
+          "title": "Хуан запинается — логика бессильна"
+        },
+        {
+          "time": 211.84,
+          "src": "media/slides/ch09_021.webp",
+          "title": "Нравственная развилка романа"
+        },
+        {
+          "time": 221.9,
+          "src": "media/slides/ch09_022.webp",
+          "title": "Когда человека считают «картофелиной»"
+        },
+        {
+          "time": 238.96,
+          "src": "media/slides/ch09_023.webp",
+          "title": "Гибель курсанта Бирда"
+        },
+        {
+          "time": 257.84,
+          "src": "media/slides/ch09_024.webp",
+          "title": "Впереди — боевой экзамен Рико"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c19_ch09_0",
+          "shortsCode": "Круг 19",
+          "time": 102.08,
+          "question": "«Военные умнее?» и «Все лучшее в жизни — бесплатно» — можно ли верить истории победителей?",
+          "anchor": "Звучит стройно и убедительно — особенно когда это говорит слепой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c25_ch09_1",
+          "shortsCode": "Круг 25",
+          "time": 212.04,
+          "question": "Стоит ли тысяча пленных — или один пленный — большой войны?",
+          "anchor": "Вот одна из самых острых нравственных развилок всего романа. С",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Раздел 10. Операция «Ройялти»: Блэкстоун, форма тридцать один и Зим",
+      "shortTitle": "Операция «Ройялти»: Блэкстоун, форма тридцать один и Зим",
+      "duration": 265.99,
+      "audio": "media/chapters/ch10.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch10_001.webp",
+          "title": "Полевая практика и форма тридцать один"
+        },
+        {
+          "time": 14.78,
+          "src": "media/slides/ch10_002.webp",
+          "title": "Полк «Чёрных Стражей» и капитан Блэкстоун"
+        },
+        {
+          "time": 24.16,
+          "src": "media/slides/ch10_003.webp",
+          "title": "Ритуал кают-компании"
+        },
+        {
+          "time": 33.02,
+          "src": "media/slides/ch10_004.webp",
+          "title": "Предупреждение Блэки: никаких медалей"
+        },
+        {
+          "time": 44.84,
+          "src": "media/slides/ch10_005.webp",
+          "title": "Начало операции «Ройялти»"
+        },
+        {
+          "time": 53.28,
+          "src": "media/slides/ch10_006.webp",
+          "title": "Охота за живыми интеллектуалами улья"
+        },
+        {
+          "time": 67.4,
+          "src": "media/slides/ch10_007.webp",
+          "title": "Спуск в тёмные подземные норы"
+        },
+        {
+          "time": 74.48,
+          "src": "media/slides/ch10_008.webp",
+          "title": "Взвод Рико идёт в туннели"
+        },
+        {
+          "time": 78.64,
+          "src": "media/slides/ch10_009.webp",
+          "title": "Обвал свода — Рико теряет сознание"
+        },
+        {
+          "time": 86.24,
+          "src": "media/slides/ch10_010.webp",
+          "title": "Госпитальная койка транспорта «Аргонн»"
+        },
+        {
+          "time": 92.7,
+          "src": "media/slides/ch10_011.webp",
+          "title": "Месяц тяжёлых самообвинений"
+        },
+        {
+          "time": 102.46,
+          "src": "media/slides/ch10_012.webp",
+          "title": "Ожидание креста в форме тридцать один"
+        },
+        {
+          "time": 109.44,
+          "src": "media/slides/ch10_013.webp",
+          "title": "Учебники по математике на койке"
+        },
+        {
+          "time": 120.48,
+          "src": "media/slides/ch10_014.webp",
+          "title": "Настоящие итоги операции «Ройялти»"
+        },
+        {
+          "time": 125.0,
+          "src": "media/slides/ch10_015.webp",
+          "title": "Капитан Блэкстоун выжил"
+        },
+        {
+          "time": 128.88,
+          "src": "media/slides/ch10_016.webp",
+          "title": "Шесть живых интеллектуалов из сотен взводов"
+        },
+        {
+          "time": 142.12,
+          "src": "media/slides/ch10_017.webp",
+          "title": "Подвиг взводного сержанта"
+        },
+        {
+          "time": 150.54,
+          "src": "media/slides/ch10_018.webp",
+          "title": "Это был Чарльз Зим"
+        },
+        {
+          "time": 161.72,
+          "src": "media/slides/ch10_019.webp",
+          "title": "«Я не имею права быть старше его!»"
+        },
+        {
+          "time": 173.1,
+          "src": "media/slides/ch10_020.webp",
+          "title": "Производство во вторые лейтенанты"
+        },
+        {
+          "time": 177.64,
+          "src": "media/slides/ch10_021.webp",
+          "title": "«Оправдал за недостатком улик»"
+        },
+        {
+          "time": 185.34,
+          "src": "media/slides/ch10_022.webp",
+          "title": "Совсем не киношный экзамен"
+        },
+        {
+          "time": 201.22,
+          "src": "media/slides/ch10_023.webp",
+          "title": "Что проверяет Блэкстоун"
+        },
+        {
+          "time": 211.7,
+          "src": "media/slides/ch10_024.webp",
+          "title": "Второй лейтенант Рико на космодроме"
+        },
+        {
+          "time": 218.42,
+          "src": "media/slides/ch10_025.webp",
+          "title": "«Твой дом там, где твоё сердце»"
+        },
+        {
+          "time": 233.02,
+          "src": "media/slides/ch10_026.webp",
+          "title": "Возвращение на войну без конца"
+        },
+        {
+          "time": 238.76,
+          "src": "media/slides/ch10_027.webp",
+          "title": "О чём роман предпочитает молчать"
+        },
+        {
+          "time": 254.58,
+          "src": "media/slides/ch10_028.webp",
+          "title": "Что будет, когда война закончится"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c23_ch10_0",
+          "shortsCode": "Круг 23",
+          "time": 185.54,
+          "question": "Операция «Ройялти»: что проверяет капитан Блэкстоун, «оправдавший за недостатком улик», и зачем Зим оказывается под началом Рико?",
+          "anchor": "Посмотрите на этот странный, совсем не киношный экзамен. Главный герой",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c26_ch10_1",
+          "shortsCode": "Круг 26",
+          "time": 238.96,
+          "question": "О чём книга молчит: а что будет, когда война закончится?",
+          "anchor": "Но здесь возникает тревожный вопрос, о котором сам роман предпочитает",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Раздел 11. Клендату, плечо отца и справка о Роджере Янге",
+      "shortTitle": "Клендату, плечо отца и справка о Роджере Янге",
+      "duration": 225.56,
+      "audio": "media/chapters/ch11.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch11_001.webp",
+          "title": "Короткая глава — как вдох перед прыжком"
+        },
+        {
+          "time": 4.7,
+          "src": "media/slides/ch11_002.webp",
+          "title": "«Разве я сторож брату моему?»"
+        },
+        {
+          "time": 13.69,
+          "src": "media/slides/ch11_003.webp",
+          "title": "Спасти одного — спасти всех"
+        },
+        {
+          "time": 23.74,
+          "src": "media/slides/ch11_004.webp",
+          "title": "Зеркало первой главы"
+        },
+        {
+          "time": 30.92,
+          "src": "media/slides/ch11_005.webp",
+          "title": "«Дикобразы Рико» перед стартом"
+        },
+        {
+          "time": 39.04,
+          "src": "media/slides/ch11_006.webp",
+          "title": "Впереди — главная планета Клендату"
+        },
+        {
+          "time": 42.76,
+          "src": "media/slides/ch11_007.webp",
+          "title": "Пленные люди внизу на планете"
+        },
+        {
+          "time": 51.3,
+          "src": "media/slides/ch11_008.webp",
+          "title": "Пехота идёт вниз без обратного катера"
+        },
+        {
+          "time": 57.68,
+          "src": "media/slides/ch11_009.webp",
+          "title": "Урок майора Рейда оплачивается кровью"
+        },
+        {
+          "time": 65.9,
+          "src": "media/slides/ch11_010.webp",
+          "title": "Лейтенант Рико и курсант-стажёр"
+        },
+        {
+          "time": 76.02,
+          "src": "media/slides/ch11_011.webp",
+          "title": "Капитан Джелал на протезах"
+        },
+        {
+          "time": 81.58,
+          "src": "media/slides/ch11_012.webp",
+          "title": "Снова знакомый колотун"
+        },
+        {
+          "time": 92.58,
+          "src": "media/slides/ch11_013.webp",
+          "title": "Самый надёжный человек на корабле"
+        },
+        {
+          "time": 98.22,
+          "src": "media/slides/ch11_014.webp",
+          "title": "«Как на манёврах, сынок» — «Помню, пап»"
+        },
+        {
+          "time": 106.88,
+          "src": "media/slides/ch11_015.webp",
+          "title": "Быстрое объятие и вход в капсулы"
+        },
+        {
+          "time": 114.68,
+          "src": "media/slides/ch11_016.webp",
+          "title": "«Дикобразы Рико к броску готовы!»"
+        },
+        {
+          "time": 124.08,
+          "src": "media/slides/ch11_017.webp",
+          "title": "Марш Роджера Янга"
+        },
+        {
+          "time": 129.72,
+          "src": "media/slides/ch11_018.webp",
+          "title": "Историческая справка без фантастики"
+        },
+        {
+          "time": 148.36,
+          "src": "media/slides/ch11_019.webp",
+          "title": "Подвиг рядового на острове Нью-Джорджия"
+        },
+        {
+          "time": 162.34,
+          "src": "media/slides/ch11_020.webp",
+          "title": "Сила мужественного финала"
+        },
+        {
+          "time": 172.18,
+          "src": "media/slides/ch11_021.webp",
+          "title": "Ответ через пятнадцать лет — другая война"
+        },
+        {
+          "time": 184.7,
+          "src": "media/slides/ch11_022.webp",
+          "title": "Чужак в одинаковом скафандре"
+        },
+        {
+          "time": 198.74,
+          "src": "media/slides/ch11_023.webp",
+          "title": "Контрольный опыт: два героя рядом"
+        },
+        {
+          "time": 207.76,
+          "src": "media/slides/ch11_024.webp",
+          "title": "Граница между двумя правдами о войне"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c27_ch11_0",
+          "shortsCode": "Круг 27",
+          "time": 198.94,
+          "question": "Контрольный опыт: Хуан Рико против Уильяма Манделы («Бесконечная война» Холдемана)",
+          "anchor": "Давайте устроим контрольный опыт и поставим рядом двух героев в",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Раздел 12. После книги (часть 1): скрытая идея, массовый читатель и слом договора",
+      "shortTitle": "После книги (часть 1): скрытая идея, массовый читатель и слом договора",
+      "duration": 232.84,
+      "audio": "media/chapters/ch12.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch12_001.webp",
+          "title": "Закрыта последняя страница"
+        },
+        {
+          "time": 6.7,
+          "src": "media/slides/ch12_002.webp",
+          "title": "Полвека яростных споров"
+        },
+        {
+          "time": 18.62,
+          "src": "media/slides/ch12_003.webp",
+          "title": "Громкие лозунги на поверхности"
+        },
+        {
+          "time": 25.64,
+          "src": "media/slides/ch12_004.webp",
+          "title": "Открытая тема, но не скрытая пружина"
+        },
+        {
+          "time": 29.16,
+          "src": "media/slides/ch12_005.webp",
+          "title": "Никаких других взрослых нет"
+        },
+        {
+          "time": 38.02,
+          "src": "media/slides/ch12_006.webp",
+          "title": "Систему держишь только ты сам"
+        },
+        {
+          "time": 46.08,
+          "src": "media/slides/ch12_007.webp",
+          "title": "Глубинный дискомфорт слов Эмилио"
+        },
+        {
+          "time": 57.1,
+          "src": "media/slides/ch12_008.webp",
+          "title": "Честный вопрос к себе"
+        },
+        {
+          "time": 60.34,
+          "src": "media/slides/ch12_009.webp",
+          "title": "За дверью «игрушечной комнаты»"
+        },
+        {
+          "time": 78.6,
+          "src": "media/slides/ch12_010.webp",
+          "title": "Картина живых читательских отзывов"
+        },
+        {
+          "time": 87.36,
+          "src": "media/slides/ch12_011.webp",
+          "title": "Половина спорит о политике и выборах"
+        },
+        {
+          "time": 93.58,
+          "src": "media/slides/ch12_012.webp",
+          "title": "Треть обсуждает милитаризм"
+        },
+        {
+          "time": 98.46,
+          "src": "media/slides/ch12_013.webp",
+          "title": "Призма сатирического кино"
+        },
+        {
+          "time": 104.38,
+          "src": "media/slides/ch12_014.webp",
+          "title": "Треть слышит тему взросления"
+        },
+        {
+          "time": 110.7,
+          "src": "media/slides/ch12_015.webp",
+          "title": "Личный вопрос тонет в политическом споре"
+        },
+        {
+          "time": 118.08,
+          "src": "media/slides/ch12_016.webp",
+          "title": "Почему читатель застревает на своём уровне"
+        },
+        {
+          "time": 119.82,
+          "src": "media/slides/ch12_017.webp",
+          "title": "Вопрос другого уровня"
+        },
+        {
+          "time": 135.36,
+          "src": "media/slides/ch12_018.webp",
+          "title": "Внутренний разрыв самой книги"
+        },
+        {
+          "time": 147.02,
+          "src": "media/slides/ch12_019.webp",
+          "title": "На словах — 95% мирной службы"
+        },
+        {
+          "time": 159.0,
+          "src": "media/slides/ch12_020.webp",
+          "title": "В сюжете зрелость — только в форме"
+        },
+        {
+          "time": 167.02,
+          "src": "media/slides/ch12_021.webp",
+          "title": "Эмилио бросает мирное дело"
+        },
+        {
+          "time": 178.6,
+          "src": "media/slides/ch12_022.webp",
+          "title": "Обесценены ли обычные мирные люди"
+        },
+        {
+          "time": 195.94,
+          "src": "media/slides/ch12_023.webp",
+          "title": "Слом жанрового договора"
+        },
+        {
+          "time": 201.26,
+          "src": "media/slides/ch12_024.webp",
+          "title": "Ждал боевик — попал на семинар по этике"
+        },
+        {
+          "time": 215.48,
+          "src": "media/slides/ch12_025.webp",
+          "title": "Почему слом договора разделяет читателей"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c28_ch12_0",
+          "shortsCode": "Круг 28",
+          "time": 57.3,
+          "question": "Скрытая идея: чего мы на самом деле боимся, читая эту книгу?",
+          "anchor": "Остановимся и спросим себя честно. Чего мы на самом деле",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c29_ch12_1",
+          "shortsCode": "Круг 29",
+          "time": 118.28,
+          "question": "Почему политический спор и фильм перетягивают внимание массового читателя от личного вопроса книги?",
+          "anchor": "Почему так происходит? Почему, даже когда треть читателей замечает тему",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c30_ch12_2",
+          "shortsCode": "Круг 30",
+          "time": 178.8,
+          "question": "Не обесценивает ли сама книга мирных людей — и прав ли читатель, видя в штатских «неудачников»?",
+          "anchor": "Не обесценивает ли сама книга обычных мирных людей — врачей,",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c31_ch12_3",
+          "shortsCode": "Круг 31",
+          "time": 215.68,
+          "question": "«Ждал боевик — получил лекции»: где ломается договор с читателем?",
+          "anchor": "Где именно ломается первый договор автора с читателем — «ждал",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Раздел 13. После книги (часть 2): фильм Верховена, критики и личный перевал",
+      "shortTitle": "После книги (часть 2): фильм Верховена, критики и личный перевал",
+      "duration": 221.04,
+      "audio": "media/chapters/ch13.flac",
+      "slides": [
+        {
+          "time": 0.0,
+          "src": "media/slides/ch13_001.webp",
+          "title": "Тень экранизации 1997 года"
+        },
+        {
+          "time": 8.26,
+          "src": "media/slides/ch13_002.webp",
+          "title": "Язвительная пародия вместо прочтения"
+        },
+        {
+          "time": 19.16,
+          "src": "media/slides/ch13_003.webp",
+          "title": "Исчезнувшие скафандры и глубина романа"
+        },
+        {
+          "time": 33.24,
+          "src": "media/slides/ch13_004.webp",
+          "title": "Сатира вытеснила оригинал"
+        },
+        {
+          "time": 39.12,
+          "src": "media/slides/ch13_005.webp",
+          "title": "Какого вопроса побоялась пародия"
+        },
+        {
+          "time": 54.12,
+          "src": "media/slides/ch13_006.webp",
+          "title": "Бури литературной критики"
+        },
+        {
+          "time": 60.46,
+          "src": "media/slides/ch13_007.webp",
+          "title": "Возражение 1961 года о коррупции власти"
+        },
+        {
+          "time": 71.88,
+          "src": "media/slides/ch13_008.webp",
+          "title": "Яростная атака 1978 года"
+        },
+        {
+          "time": 87.06,
+          "src": "media/slides/ch13_009.webp",
+          "title": "Академические критики и защитники книги"
+        },
+        {
+          "time": 96.7,
+          "src": "media/slides/ch13_010.webp",
+          "title": "Где критика права, а где бьёт мимо"
+        },
+        {
+          "time": 108.0,
+          "src": "media/slides/ch13_011.webp",
+          "title": "Высокая читательская оценка сквозь десятилетия"
+        },
+        {
+          "time": 124.22,
+          "src": "media/slides/ch13_012.webp",
+          "title": "Почему она задевает за живое"
+        },
+        {
+          "time": 126.8,
+          "src": "media/slides/ch13_013.webp",
+          "title": "«Подушка горя» под всеми лекциями"
+        },
+        {
+          "time": 134.42,
+          "src": "media/slides/ch13_014.webp",
+          "title": "Мирная жизнь держится на будничной гибели"
+        },
+        {
+          "time": 141.3,
+          "src": "media/slides/ch13_015.webp",
+          "title": "Волны радости: письмо Дюбуа и «Роджер Янг»"
+        },
+        {
+          "time": 148.89,
+          "src": "media/slides/ch13_016.webp",
+          "title": "Встреча с отцом и его рука на плече"
+        },
+        {
+          "time": 155.52,
+          "src": "media/slides/ch13_017.webp",
+          "title": "«Как на манёврах, сынок» — «Помню, пап»"
+        },
+        {
+          "time": 172.4,
+          "src": "media/slides/ch13_018.webp",
+          "title": "Не учебник по государству будущего"
+        },
+        {
+          "time": 182.18,
+          "src": "media/slides/ch13_019.webp",
+          "title": "«Мобильная пехота — это ты»"
+        },
+        {
+          "time": 192.64,
+          "src": "media/slides/ch13_020.webp",
+          "title": "Перестать ждать «других взрослых»"
+        },
+        {
+          "time": 203.2,
+          "src": "media/slides/ch13_021.webp",
+          "title": "Последний вопрос после закрытой книги"
+        },
+        {
+          "time": 208.68,
+          "src": "media/slides/ch13_022.webp",
+          "title": "Твой личный перевал в мирной жизни"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q_c32_ch13_0",
+          "shortsCode": "Круг 32",
+          "time": 39.32,
+          "question": "Что фильм Пола Верховена изменил — и чего побоялся?",
+          "anchor": "Что именно изменил Пол Верховен в своём фильме — и",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c33_ch13_1",
+          "shortsCode": "Круг 33",
+          "time": 96.9,
+          "question": "Сильнейший оппонент: в чём прав и в чём ошибается Майкл Муркок?",
+          "anchor": "В чём Майкл Муркок и ранние критики действительно поймали Хайнлайна",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c34_ch13_2",
+          "shortsCode": "Круг 34",
+          "time": 155.72,
+          "question": "Подушка горя и волны радости: почему светлая сцена с отцом работает так сильно?",
+          "anchor": "Почему всего две короткие реплики перед последним броском — «Как",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        },
+        {
+          "id": "q_c35_ch13_3",
+          "shortsCode": "Круг 35",
+          "time": 203.4,
+          "question": "Если «других взрослых нет» — где твой личный «перевал» сегодня?",
+          "anchor": "И последний вопрос, с которым остаётся каждый из нас, когда",
+          "shortSrc": null,
+          "youtubeId": null,
+          "youtubeUrl": null,
+          "durationSec": 12
+        }
+      ],
+      "circles": []
+    }
+  ]
+}
